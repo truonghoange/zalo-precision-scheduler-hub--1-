@@ -1,0 +1,5 @@
+{
+  "name": "Zalo Precision Scheduler Hub",
+  "description": "A dashboard to generate and configure ultra-precise Python automation scripts for Zalo, featuring system clock synchronization and AI-powered message refinement.",
+  "requestFramePermissions": []
+}
